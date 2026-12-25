@@ -1,0 +1,1 @@
+# YOUNIS AI\nNative WPF .NET 8 + LLamaSharp (llama.cpp) + GGUF Qwen 1.5B Q4. Optimized 8GB RAM, CPU inference.\nBuild: Build-Release.bat on Windows 11.

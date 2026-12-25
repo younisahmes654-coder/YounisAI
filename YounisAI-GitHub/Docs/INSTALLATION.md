@@ -1,0 +1,1 @@
+# Younis AI Installation\n1. Run YounisAI-Setup.exe\n2. First launch downloads/asks for Qwen2.5-1.5B Q4 GGUF (~1GB) to %AppData%\\YounisAI\\Models\\qwen2.5-1.5b-q4.gguf\n3. Offline after that. Online API optional in Settings.\n\nBuild from source (Windows): Install .NET 8 SDK + Inno Setup 6, run Build-Release.bat

@@ -1,0 +1,1 @@
+# Troubleshooting\n- Slow: close apps, model is CPU 4 threads, ctx 2048 for 8GB RAM / i5 3rd gen.\n- No voice: enable mic privacy in Windows Settings.\n- Model missing: check path in Installation guide.\n- Update model: replace GGUF file, restart.
